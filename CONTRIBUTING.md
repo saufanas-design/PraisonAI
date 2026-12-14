@@ -1,4 +1,12 @@
 # Contributing to PraisonAI
+# Contributing to PraisonAI
+# Contributing to PraisonAI
+# Contributing to PraisonAI
+# Contributing to PraisonAI
+# Contributing to PraisonAI
+# Contributing to PraisonAI
+# Contributing to PraisonAI
+# Contributing to PraisonAI
 
 Thank you for your interest! Here's how to get started:
 
